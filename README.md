@@ -1,5 +1,8 @@
-# 💫 About Me:
-🛠️ I'm currently working on<br>• Building full working websites<br><br>🤝 I'm looking to collaborate on<br>• Everything related to websites and projects<br><br>🤝 I'm open to<br>• New projects and opportunities<br><br>🌱 I'm currently learning<br>• Backend development, more deeply<br><br>💬 Ask me about<br>• Websites, if you want one built<br><br>⚡ Fun fact<br>• I build websites crazy cheap<br>
+Hi, I’m a beginner developer who enjoys turning ideas into working websites and learning how things actually function behind the scenes. I approach development with a professional mindset, but I keep things light because curiosity works better when it’s having fun.
+
+Right now, I’m focused on building real projects, strengthening my fundamentals, and growing step by step through consistent practice. I’m open to collaborations, new projects, and opportunities that help me learn and improve.
+
+If you want to talk about websites, need something built, or just enjoy watching progress happen one commit at a time, feel free to reach out.
 
 
 ## 🌐 Socials:
